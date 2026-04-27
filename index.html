@@ -215,8 +215,10 @@ function orderNow(cake) {
 
 function whatsappOrder() {
     let phone = "917022238844";
-    let message = "Hello, I want to order a cake";
-    window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(message));
+    let message = "Hello 👋 I want to order a cake 🍰%0A%0A" +
+                  "👉 Please share your catalog%0A" +
+                  "Or type MENU to see options";
+    window.open("https://wa.me/" + phone + "?text=" + message);
 }
 
 /* IMAGE POPUP */
